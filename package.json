@@ -1,0 +1,13 @@
+{
+  "name": "classroom-wrapper",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Full-viewport iframe wrapper with popup blocking and fallback favicon",
+  "scripts": {
+    "start": "npx serve -s .",
+    "dev": "npx serve ."
+  },
+  "devDependencies": {
+    "serve": "^14.2.4"
+  }
+}
